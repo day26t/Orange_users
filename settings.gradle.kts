@@ -1,0 +1,1 @@
+rootProject.name = "Orange_hrm_Ui"
