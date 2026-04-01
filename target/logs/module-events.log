@@ -1,0 +1,394 @@
+[2026-04-01] 00:00:07 HttpRequest:31 [INFO] - Performed GET public/v2/users
+[2026-04-01] 00:00:09 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:00:09 HttpRequest:67 [WARN] - [
+    {
+        "id": 8419665,
+        "name": "Domingo Stark",
+        "email": "shavonne.hettinger@gmail.com",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8419257,
+        "name": "Hyman Carter",
+        "email": "oswaldo.thompson@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8419216,
+        "name": "Willow",
+        "email": "lavonda.paucek@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418036,
+        "name": "Atmananda Desai",
+        "email": "atmananda_desai@lakin.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418035,
+        "name": "Sameer Sinha",
+        "email": "sinha_sameer@fahey.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418034,
+        "name": "Atmananda Shukla Jr.",
+        "email": "jr_atmananda_shukla@yost.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418033,
+        "name": "Govinda Marar",
+        "email": "marar_govinda@bernhard-trantow.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8418032,
+        "name": "Sushil Chaturvedi",
+        "email": "chaturvedi_sushil@bednar.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418029,
+        "name": "Mangala Kakkar",
+        "email": "kakkar_mangala@johnston.example",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418028,
+        "name": "Mrs. Anshula Shah",
+        "email": "mrs_anshula_shah@leffler.test",
+        "gender": "male",
+        "status": "inactive"
+    }
+]
+[2026-04-01] 00:00:09 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 00:00:09 HttpRequest:38 [INFO] - Performed POST public/v2/users
+[2026-04-01] 00:00:09 HttpRequest:39 [INFO] - Body is {"id":null,"email":"gregg.lynch@hotmail.com","name":"Arica Steuber","gender":"female","status":"active"}
+[2026-04-01] 00:00:10 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:00:10 HttpRequest:67 [WARN] - {
+    "id": 8419669,
+    "name": "Arica Steuber",
+    "email": "gregg.lynch@hotmail.com",
+    "gender": "female",
+    "status": "active"
+}
+[2026-04-01] 00:00:10 HttpRequest:68 [WARN] - Status code is: 201
+[2026-04-01] 00:01:21 HttpRequest:31 [INFO] - Performed GET public/v2/users
+[2026-04-01] 00:01:22 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:01:22 HttpRequest:67 [WARN] - [
+    {
+        "id": 8419669,
+        "name": "Arica Steuber",
+        "email": "gregg.lynch@hotmail.com",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8419665,
+        "name": "Domingo Stark",
+        "email": "shavonne.hettinger@gmail.com",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8419257,
+        "name": "Hyman Carter",
+        "email": "oswaldo.thompson@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8419216,
+        "name": "Willow",
+        "email": "lavonda.paucek@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418036,
+        "name": "Atmananda Desai",
+        "email": "atmananda_desai@lakin.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418035,
+        "name": "Sameer Sinha",
+        "email": "sinha_sameer@fahey.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418034,
+        "name": "Atmananda Shukla Jr.",
+        "email": "jr_atmananda_shukla@yost.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418033,
+        "name": "Govinda Marar",
+        "email": "marar_govinda@bernhard-trantow.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8418032,
+        "name": "Sushil Chaturvedi",
+        "email": "chaturvedi_sushil@bednar.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418029,
+        "name": "Mangala Kakkar",
+        "email": "kakkar_mangala@johnston.example",
+        "gender": "male",
+        "status": "active"
+    }
+]
+[2026-04-01] 00:01:22 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 00:01:22 HttpRequest:38 [INFO] - Performed POST public/v2/users
+[2026-04-01] 00:01:22 HttpRequest:39 [INFO] - Body is {"id":null,"email":"garnet.labadie@hotmail.com","name":"Candra Stoltenberg","gender":"male","status":"active"}
+[2026-04-01] 00:01:24 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:01:24 HttpRequest:67 [WARN] - {
+    "id": 8419670,
+    "name": "Candra Stoltenberg",
+    "email": "garnet.labadie@hotmail.com",
+    "gender": "male",
+    "status": "active"
+}
+[2026-04-01] 00:01:24 HttpRequest:68 [WARN] - Status code is: 201
+[2026-04-01] 00:02:27 HttpRequest:31 [INFO] - Performed GET public/v2/users
+[2026-04-01] 00:02:29 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:02:29 HttpRequest:67 [WARN] - [
+    {
+        "id": 8419670,
+        "name": "Candra Stoltenberg",
+        "email": "garnet.labadie@hotmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8419669,
+        "name": "Arica Steuber",
+        "email": "gregg.lynch@hotmail.com",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8419665,
+        "name": "Domingo Stark",
+        "email": "shavonne.hettinger@gmail.com",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8419257,
+        "name": "Hyman Carter",
+        "email": "oswaldo.thompson@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8419216,
+        "name": "Willow",
+        "email": "lavonda.paucek@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418036,
+        "name": "Atmananda Desai",
+        "email": "atmananda_desai@lakin.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418035,
+        "name": "Sameer Sinha",
+        "email": "sinha_sameer@fahey.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418034,
+        "name": "Atmananda Shukla Jr.",
+        "email": "jr_atmananda_shukla@yost.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418033,
+        "name": "Govinda Marar",
+        "email": "marar_govinda@bernhard-trantow.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8418032,
+        "name": "Sushil Chaturvedi",
+        "email": "chaturvedi_sushil@bednar.example",
+        "gender": "male",
+        "status": "inactive"
+    }
+]
+[2026-04-01] 00:02:29 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 00:02:29 HttpRequest:38 [INFO] - Performed POST public/v2/users
+[2026-04-01] 00:02:29 HttpRequest:39 [INFO] - Body is {"id":null,"email":"lorrie.hauck@gmail.com","name":"Winford Bogan","gender":"female","status":"active"}
+[2026-04-01] 00:02:30 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:02:30 HttpRequest:67 [WARN] - {
+    "id": 8419675,
+    "name": "Winford Bogan",
+    "email": "lorrie.hauck@gmail.com",
+    "gender": "female",
+    "status": "active"
+}
+[2026-04-01] 00:02:30 HttpRequest:68 [WARN] - Status code is: 201
+[2026-04-01] 00:02:30 HttpRequest:31 [INFO] - Performed GET public/v2/users/8419675
+[2026-04-01] 00:02:31 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:02:31 HttpRequest:67 [WARN] - {
+    "id": 8419675,
+    "name": "Winford Bogan",
+    "email": "lorrie.hauck@gmail.com",
+    "gender": "female",
+    "status": "active"
+}
+[2026-04-01] 00:02:31 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 00:02:31 HttpRequest:46 [INFO] - Performed PUT public/v2/users/8419675
+[2026-04-01] 00:02:31 HttpRequest:47 [INFO] - Body is {"id":null,"email":"lorrie.hauck@gmail.com","name":"Updaaate","gender":"female","status":"active"}
+[2026-04-01] 00:02:32 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:02:32 HttpRequest:67 [WARN] - {
+    "email": "lorrie.hauck@gmail.com",
+    "name": "Updaaate",
+    "gender": "female",
+    "status": "active",
+    "id": 8419675
+}
+[2026-04-01] 00:02:32 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 00:02:32 HttpRequest:57 [INFO] - Performed DELETE public/v2/users/8419675
+[2026-04-01] 00:02:33 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 00:02:33 HttpRequest:67 [WARN] - 
+[2026-04-01] 00:02:33 HttpRequest:68 [WARN] - Status code is: 204
+[2026-04-01] 02:52:27 HttpRequest:31 [INFO] - Performed GET public/v2/users
+[2026-04-01] 02:52:29 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 02:52:29 HttpRequest:67 [WARN] - [
+    {
+        "id": 8419670,
+        "name": "Candra Stoltenberg",
+        "email": "garnet.labadie@hotmail.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8419669,
+        "name": "Arica Steuber",
+        "email": "gregg.lynch@hotmail.com",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8419665,
+        "name": "Domingo Stark",
+        "email": "shavonne.hettinger@gmail.com",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8419257,
+        "name": "Hyman Carter",
+        "email": "oswaldo.thompson@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8419216,
+        "name": "Willow",
+        "email": "lavonda.paucek@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418036,
+        "name": "Atmananda Desai",
+        "email": "atmananda_desai@lakin.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8418035,
+        "name": "Sameer Sinha",
+        "email": "sinha_sameer@fahey.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418034,
+        "name": "Atmananda Shukla Jr.",
+        "email": "jr_atmananda_shukla@yost.example",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8418033,
+        "name": "Govinda Marar",
+        "email": "marar_govinda@bernhard-trantow.test",
+        "gender": "female",
+        "status": "active"
+    },
+    {
+        "id": 8418032,
+        "name": "Sushil Chaturvedi",
+        "email": "chaturvedi_sushil@bednar.example",
+        "gender": "male",
+        "status": "inactive"
+    }
+]
+[2026-04-01] 02:52:29 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 02:52:29 HttpRequest:38 [INFO] - Performed POST public/v2/users
+[2026-04-01] 02:52:29 HttpRequest:39 [INFO] - Body is {"id":null,"email":"lara.wyman@hotmail.com","name":"Kenisha Bechtelar","gender":"male","status":"inactive"}
+[2026-04-01] 02:52:31 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 02:52:31 HttpRequest:67 [WARN] - {
+    "id": 8419778,
+    "name": "Kenisha Bechtelar",
+    "email": "lara.wyman@hotmail.com",
+    "gender": "male",
+    "status": "inactive"
+}
+[2026-04-01] 02:52:31 HttpRequest:68 [WARN] - Status code is: 201
+[2026-04-01] 02:52:31 HttpRequest:31 [INFO] - Performed GET public/v2/users/8419778
+[2026-04-01] 02:52:31 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 02:52:31 HttpRequest:67 [WARN] - {
+    "id": 8419778,
+    "name": "Kenisha Bechtelar",
+    "email": "lara.wyman@hotmail.com",
+    "gender": "male",
+    "status": "inactive"
+}
+[2026-04-01] 02:52:31 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 02:52:31 HttpRequest:46 [INFO] - Performed PUT public/v2/users/8419778
+[2026-04-01] 02:52:31 HttpRequest:47 [INFO] - Body is {"id":null,"email":"lara.wyman@hotmail.com","name":"Updaaate","gender":"male","status":"inactive"}
+[2026-04-01] 02:52:32 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 02:52:32 HttpRequest:67 [WARN] - {
+    "email": "lara.wyman@hotmail.com",
+    "name": "Updaaate",
+    "gender": "male",
+    "status": "inactive",
+    "id": 8419778
+}
+[2026-04-01] 02:52:32 HttpRequest:68 [WARN] - Status code is: 200
+[2026-04-01] 02:52:32 HttpRequest:57 [INFO] - Performed DELETE public/v2/users/8419778
+[2026-04-01] 02:52:33 HttpRequest:66 [WARN] - Response is: 
+[2026-04-01] 02:52:33 HttpRequest:67 [WARN] - 
+[2026-04-01] 02:52:33 HttpRequest:68 [WARN] - Status code is: 204

@@ -1,0 +1,96 @@
+[2026-03-30] 20:42:30 HttpRequest:31 [INFO] - Performed GET public/v2/users
+[2026-03-30] 20:42:32 HttpRequest:66 [WARN] - Response is: 
+[2026-03-30] 20:42:32 HttpRequest:67 [WARN] - [
+    {
+        "id": 8417619,
+        "name": "Randee",
+        "email": "walton.fritsch@yahoo.com",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8417058,
+        "name": "Minakshi Banerjee",
+        "email": "banerjee_minakshi@anderson.test",
+        "gender": "male",
+        "status": "inactive"
+    },
+    {
+        "id": 8417057,
+        "name": "Opaline Agarwal",
+        "email": "opaline_agarwal@schulist-upton.test",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8417056,
+        "name": "Paramartha Ahuja Jr.",
+        "email": "paramartha_ahuja_jr@ankunding.example",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8417055,
+        "name": "Chapala Adiga",
+        "email": "chapala_adiga@gerhold-fahey.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8417054,
+        "name": "Mrs. Deeptimoy Embranthiri",
+        "email": "deeptimoy_embranthiri_mrs@lueilwitz.example",
+        "gender": "female",
+        "status": "inactive"
+    },
+    {
+        "id": 8417053,
+        "name": "Gaurang Agarwal",
+        "email": "gaurang_agarwal@buckridge.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8417052,
+        "name": "Trilokanath Nehru",
+        "email": "nehru_trilokanath@weimann.test",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8417050,
+        "name": "Devangana Bhattathiri",
+        "email": "bhattathiri_devangana@schamberger.example",
+        "gender": "male",
+        "status": "active"
+    },
+    {
+        "id": 8417049,
+        "name": "Pres. Anagh Khanna",
+        "email": "khanna_pres_anagh@okeefe-ortiz.example",
+        "gender": "female",
+        "status": "active"
+    }
+]
+[2026-03-30] 20:42:32 HttpRequest:68 [WARN] - Status code is: 200
+[2026-03-30] 20:42:32 HttpRequest:31 [INFO] - Performed GET public/v2/users/8415847
+[2026-03-30] 20:42:33 HttpRequest:66 [WARN] - Response is: 
+[2026-03-30] 20:42:33 HttpRequest:67 [WARN] - {
+    "id": 8415847,
+    "name": "Gigi",
+    "email": "gigi3@gmail.com",
+    "gender": "female",
+    "status": "active"
+}
+[2026-03-30] 20:42:33 HttpRequest:68 [WARN] - Status code is: 200
+[2026-03-30] 20:42:33 HttpRequest:38 [INFO] - Performed POST public/v2/users
+[2026-03-30] 20:42:33 HttpRequest:39 [INFO] - Body is {"id":null,"email":"dotty.friesen@hotmail.com","name":"Arturo","gender":"male","status":"active"}
+[2026-03-30] 20:42:34 HttpRequest:66 [WARN] - Response is: 
+[2026-03-30] 20:42:34 HttpRequest:67 [WARN] - {
+    "id": 8417628,
+    "name": "Arturo",
+    "email": "dotty.friesen@hotmail.com",
+    "gender": "male",
+    "status": "active"
+}
+[2026-03-30] 20:42:34 HttpRequest:68 [WARN] - Status code is: 201

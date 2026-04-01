@@ -1,4 +1,4 @@
-package kg.xiaomi.utils.file;
+package kg.ebay.file;
 
 public class FileManager {
 

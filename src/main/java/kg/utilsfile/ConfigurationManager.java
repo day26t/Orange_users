@@ -1,4 +1,4 @@
-package kg.xiaomi.utils.file;
+package kg.utilsfile;
 
 import org.aeonbits.owner.ConfigCache;
 
