@@ -14,7 +14,7 @@ public class UsersTest {
     UserController userController = new UserController(ConfigurationManager.getBaseConfig().gorestBaseUrl());
 
     @Test
-
+    @Tag("user")
     void performFullCrudOperationForUserTest(){
         userController.getAllUsers();
 

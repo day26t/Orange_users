@@ -15,6 +15,7 @@ public class PostsTest {
     PostController postController = new PostController(ConfigurationManager.getBaseConfig().gorestBaseUrl());
 
     @Test
+    @Tag("user")
     void postTest(){
 
         System.out.println(Arrays.toString(postController.getAllPosts())); //all posts

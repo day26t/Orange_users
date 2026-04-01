@@ -58,13 +58,14 @@ dependencies {
 }
 
 tasks.test {
-    useJUnitPlatform {
-        includeTags("user")
-    }
+    useJUnitPlatform()
 }
 
-task<Test>("userTest") {
+tasks.register<Test>("userTest") {
     useJUnitPlatform {
         includeTags("user")
     }
+    testClassesDirs = sourceSets["test"].output.classesDirs
+    classpath = sourceSets["test"].runtimeClasspath
+
 }
